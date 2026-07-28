@@ -2,22 +2,22 @@
   "videos": [
     {
       "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/1.mp4",
-      "audio_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/audio_1.mp3",
-      "loops": 1
+      "audio_url": "",
+      "loops": 5
     },
     {
       "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/2.mp4",
-      "audio_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/audio_2.mp3",
+      "audio_url": "",
       "loops": 1
     },
     {
       "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/3.mp4",
-      "audio_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/audio_3.mp3",
+      "audio_url": "",
       "loops": 1
     },
     {
       "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/4.mp4",
-      "audio_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/audio_4.mp3",
+      "audio_url": "",
       "loops": 1
     },
     {
