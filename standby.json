@@ -8,22 +8,42 @@
     {
       "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/2.mp4",
       "audio_url": "",
-      "loops": 1
+      "loops": 5
     },
     {
       "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/3.mp4",
       "audio_url": "",
-      "loops": 1
+      "loops": 5
     },
     {
       "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/4.mp4",
       "audio_url": "",
-      "loops": 1
+      "loops": 5
     },
     {
       "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/5.mp4",
-      "audio_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/audio_5.mp3",
-      "loops": 1
+      "audio_url": "",
+      "loops": 5
+    },
+    {
+      "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/6.mp4",
+      "audio_url": "",
+      "loops": 5
+    },
+    {
+      "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/7.mp4",
+      "audio_url": "",
+      "loops": 5
+    },
+    {
+      "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/8.mp4",
+      "audio_url": "",
+      "loops": 5
+    },
+    {
+      "video_url": "https://noa.it.tabdigital.cloud/public.php/dav/files/Q5qNxQgAEpcDJrA/9.mp4",
+      "audio_url": "",
+      "loops": 5
     }
   ]
 }
